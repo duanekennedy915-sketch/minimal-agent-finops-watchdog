@@ -22,7 +22,7 @@ ALERT_EMAIL="your-email@domain.com" # Replace with your alert recipient
 
 # Check API endpoint & enforce hard stop if balance drops below threshold
 echo "[$(date)] FinOps Watchdog active. Monitoring agent process..."
-...
+```
 
 👉 Download the Full Production Toolkit Here ($47) https://duanekennedy.gumroad.com/l/qrrund
 
